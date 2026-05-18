@@ -1,0 +1,52 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F370D968-9181-BC32-93DB-ED7048ED01A2" name="WASTE_TYPE">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>30B19040-8E38-D30F-88C6-03F9535F862A</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="waste_type_id" id="367290FA-C527-5B56-FCB9-E9486F84EBEA">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique identifier for a waste type ]]></commentInRDBMS>
+<generatorID>6A938DD7-7D5E-C1B3-C036-253CDFEDCE32</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="waste_type_desc" id="2ADAC631-CD68-4D89-F730-41D7A0DAC002">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Description of the waste type]]></commentInRDBMS>
+<generatorID>7B649C0E-4BB0-48DB-D0C7-DD64799C33CF</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="741D9B67-2474-14BA-33EE-D3E27525DD30" name="WASTE_TYPE_PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>8917112C-FA08-6464-F07B-95861E6C9828</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="367290FA-C527-5B56-FCB9-E9486F84EBEA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

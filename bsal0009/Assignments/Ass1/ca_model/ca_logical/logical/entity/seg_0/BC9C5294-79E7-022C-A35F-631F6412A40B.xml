@@ -1,0 +1,90 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="BC9C5294-79E7-022C-A35F-631F6412A40B" name="CONTRACT">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:05:54 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="contract_no" id="19540CDE-1A6F-36CC-5C67-6128E1BC6F00">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:06:06 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique contract number assigned to each contract]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="contract_start_date" id="0E5EFF3D-DBB0-E38C-815E-792D95BC1349">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:06:30 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date the contract begins]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="contract_end_date" id="210FB8D9-6E83-3F83-7F5C-BCA04C3C7053">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:06:40 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date the contract ends]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="auth_name" id="176837BB-5B3C-C1C8-F290-1FA344A42443">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 11:50:55 UTC</createdTime>
+<commentInRDBMS><![CDATA[council who has authority's name]]></commentInRDBMS>
+<generatorID>16559BDC-B96F-17AC-A757-7171F44A220F</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<referedAttribute>C3FB38C9-F242-779D-0C56-51CEA0E4FAED</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="ED295836-AE0F-D02A-49AB-39643408FDBF" name="CONTRACT PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:06:13 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>19540CDE-1A6F-36CC-5C67-6128E1BC6F00</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

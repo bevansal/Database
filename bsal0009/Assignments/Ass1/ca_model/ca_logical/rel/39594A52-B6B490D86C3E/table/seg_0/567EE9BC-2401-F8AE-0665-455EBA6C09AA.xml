@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="567EE9BC-2401-F8AE-0665-455EBA6C09AA" name="CONTRACT">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>BC9C5294-79E7-022C-A35F-631F6412A40B</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="contract_no" id="EC9B31D3-0288-A9D8-31A0-BC8D5A13DE11">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique contract number assigned to each contract]]></commentInRDBMS>
+<generatorID>19540CDE-1A6F-36CC-5C67-6128E1BC6F00</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="contract_start_date" id="4DC7C6F4-779A-C648-8116-A92B9B9C004B">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date the contract begins]]></commentInRDBMS>
+<generatorID>0E5EFF3D-DBB0-E38C-815E-792D95BC1349</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="contract_end_date" id="2DA47817-4556-5C1E-B63C-51B707298ADD">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date the contract ends]]></commentInRDBMS>
+<generatorID>210FB8D9-6E83-3F83-7F5C-BCA04C3C7053</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="auth_name" id="967C0BA9-8CFD-EB97-0654-ADEF3AD5C066">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[council who has authority's name]]></commentInRDBMS>
+<generatorID>176837BB-5B3C-C1C8-F290-1FA344A42443</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7C6F6F06-F6E8-FE4B-5427-AB249C56E8F7" referredColumn="D9EECF92-3C2D-5CBC-C0E4-3B34D6E4AFBA"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F435BC1A-28D0-0B7A-608F-9B70ECE1F575" name="CONTRACT_PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>ED295836-AE0F-D02A-49AB-39643408FDBF</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EC9B31D3-0288-A9D8-31A0-BC8D5A13DE11"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B7C82033-D121-BF27-F473-89A714014F19" name="CONTRACT_LOCAL_AUTHORITY_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>16559BDC-B96F-17AC-A757-7171F44A220F</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="967C0BA9-8CFD-EB97-0654-ADEF3AD5C066"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

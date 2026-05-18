@@ -1,0 +1,126 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2C9A2BC1-E2EF-9982-5D72-1B18985D65A8" name="BIN">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>7D721AB2-228B-14C2-46CA-CF81E8C5CB99</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="bin_rfid_tag" id="6AE09BE7-CB4A-2017-2447-241D9A134B28">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[24 hex characters uniquely identifying this bin]]></commentInRDBMS>
+<generatorID>D8F2B2D7-C2CC-ADDB-FCE4-8DDB03153991</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>24</dataTypeSize>
+<ownDataTypeParameters>24,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="bin_supply_date" id="5EC79B89-FCCF-752F-0BB4-D99ADD9EA2C7">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date this bin was supplied to the property]]></commentInRDBMS>
+<generatorID>9D371E24-9095-BA33-C7F3-4F5A5060931C</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="bin_replacement_reason" id="A3C77DAC-18D5-8ADE-533D-253F143FBD85">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Reason for replacement if this bin replaces a previous bin]]></commentInRDBMS>
+<generatorID>59F25D77-3CC3-AF47-C3A6-B467EFCFF816</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<constraintName>br_reasons</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>2</dataTypeSize>
+<listOfValues>
+<valueDef value="BF" description="Bin Failure"/>
+<valueDef value="DO" description="Damaged by owner"/>
+<valueDef value="DW" description="Damaged during pick up of waste"/>
+<valueDef value="S" description="Stolen"/>
+</listOfValues>
+<ownDataTypeParameters>2,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prop_id" id="BBBB0B80-F197-2E7F-9A9B-2A5B130C3AF3">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[System-generated surrogate key for property]]></commentInRDBMS>
+<generatorID>6A773DA9-218F-5D0F-E99C-0B83CA11C58B</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="91C46528-53A0-DEF9-9952-956CB7DD7763" referredColumn="2D481C8A-D010-D447-BE4B-AF07FCFB03CA"/>
+</associations>
+</Column>
+<Column name="cb_id" id="23B9CA3C-67F7-88F2-F4F7-8395DE4B0299">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[System-generated surrogate key for a contract bin offering]]></commentInRDBMS>
+<generatorID>06ECF33E-1798-092F-0C5C-E7207BDAE77A</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9C8C6A4B-BB71-5A1D-6CCA-7985AEF2FB40" referredColumn="4DC96DC2-D79C-1AE2-3C4E-04558C3773F1"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D537941F-4236-7752-5CD5-1EF5BBDB7FF1" name="BIN_PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>FFF9A548-3F9B-BEDE-6219-74854F75BD48</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6AE09BE7-CB4A-2017-2447-241D9A134B28"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="88176020-5C0B-2F81-F170-B3E7FF5E2591" name="BIN_CONTRACT_BIN_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:52 UTC</createdTime>
+<generatorID>D6BCDE33-8FC4-96BA-5A95-4D6C0A51AF09</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23B9CA3C-67F7-88F2-F4F7-8395DE4B0299"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A123D2BE-856D-74EB-18ED-EAC66F5F3947" name="BIN_PROPERTY_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:52 UTC</createdTime>
+<generatorID>02DD76B4-DA4A-96C6-2331-85EB44AFDA9B</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BBBB0B80-F197-2E7F-9A9B-2A5B130C3AF3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

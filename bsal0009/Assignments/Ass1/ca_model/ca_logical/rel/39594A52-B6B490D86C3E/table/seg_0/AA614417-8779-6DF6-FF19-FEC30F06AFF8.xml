@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AA614417-8779-6DF6-FF19-FEC30F06AFF8" name="CONTRACT_WASTE">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>15BCBB44-11C2-BE70-F401-4829C0AD9359</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cw_collection_cost_per_kg" id="0E2C9A86-6658-5C1A-88DD-BCC91D51E08E">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cost per kilogram charged for collecting this waste type under this contract]]></commentInRDBMS>
+<generatorID>535F83B8-E58E-FAC8-B56A-DE1D2BE14637</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cw_collection_frequency" id="BC6AEE10-A4A7-A129-8368-4EB155AFE360">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Frequency of collection ]]></commentInRDBMS>
+<generatorID>3B725720-D016-EBB0-6F8E-3608F1A3322B</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="waste_type_id" id="F3E23334-9B69-EA8D-B912-ECAE93A4AF92">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique identifier for a waste type ]]></commentInRDBMS>
+<generatorID>41A19BD3-18FA-0694-9D96-0477220277A0</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="23042729-10E6-203B-B3FD-D2CDB973B947" referredColumn="367290FA-C527-5B56-FCB9-E9486F84EBEA"/>
+</associations>
+</Column>
+<Column name="contract_no" id="A351F796-8C06-B208-A724-B933F00CF58B">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique contract number assigned to each contract]]></commentInRDBMS>
+<generatorID>57BB79DF-F4F7-A139-0442-C1B6BA0797A7</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A830C309-0541-DF32-B452-6D9CCE9CF2E8" referredColumn="EC9B31D3-0288-A9D8-31A0-BC8D5A13DE11"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5A8200AB-ACD1-5380-30CF-EE9CB43B2A99" name="CONTRACT_WASTE_PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>A5D7464D-CCEB-A2FE-E1FA-3E6770252A0B</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A351F796-8C06-B208-A724-B933F00CF58B"/>
+<colUsage columnID="F3E23334-9B69-EA8D-B912-ECAE93A4AF92"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1D73654D-FD8E-CC24-63E9-4ABE10B36772" name="CONTRACT_WASTE_CONTRACT_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:52 UTC</createdTime>
+<generatorID>05133F17-9B58-AB9B-79CD-651330FCA661</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A351F796-8C06-B208-A724-B933F00CF58B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="07315E1D-61F5-5A57-3BEA-DC1DBE0A5D79" name="CONTRACT_WASTE_WASTE_TYPE_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:52 UTC</createdTime>
+<generatorID>D4F66BF7-FC0B-F5EC-47CE-F06A5E620C14</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F3E23334-9B69-EA8D-B912-ECAE93A4AF92"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

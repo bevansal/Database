@@ -1,0 +1,81 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="23B6C9BB-1A20-C87D-5181-B8487C0C7225" name="PROPERTY_OWNER">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>8ABFE4D8-2FEB-7A74-E722-531A21B07E1C</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="prop_id" id="8532EB4C-1FE5-2460-40D6-552C6B98977B">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[System-generated surrogate key for property]]></commentInRDBMS>
+<generatorID>3D2908CD-90E8-C401-92D1-E2D3E807586F</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DD5B1456-C946-9D1E-3072-89A5FEF05B2C" referredColumn="2D481C8A-D010-D447-BE4B-AF07FCFB03CA"/>
+</associations>
+</Column>
+<Column name="owner_id" id="463ACE71-818C-9B7E-7481-3826F4A7D072">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[System-assigned unique identifier for a property owner]]></commentInRDBMS>
+<generatorID>883FDE2C-A65C-3220-7CC7-35E62FC0E0D6</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="17EE86D2-2BE5-38A8-AC3F-5AA8F7477513" referredColumn="E0EB0BD9-46AF-34B0-AB0B-C9B63CAD32CF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="467F5FF5-F4C6-D9CC-70F3-9D4A056227CE" name="PROPERTY_OWNER_PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>37F7CBBB-44C3-047F-DDD2-D9B3A8874486</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="463ACE71-818C-9B7E-7481-3826F4A7D072"/>
+<colUsage columnID="8532EB4C-1FE5-2460-40D6-552C6B98977B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2BA7A589-5EFD-FB40-A39F-AF301F058896" name="PROPERTY_OWNER_OWNER_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:52 UTC</createdTime>
+<generatorID>318EB371-4310-198D-0311-240F89B79500</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="463ACE71-818C-9B7E-7481-3826F4A7D072"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D6FE4FCD-2A7E-209A-A9D9-58C7E7B66560" name="PROPERTY_OWNER_PROPERTY_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:52 UTC</createdTime>
+<generatorID>FA442CB5-394A-65B5-7D7F-416645D2C865</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8532EB4C-1FE5-2460-40D6-552C6B98977B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

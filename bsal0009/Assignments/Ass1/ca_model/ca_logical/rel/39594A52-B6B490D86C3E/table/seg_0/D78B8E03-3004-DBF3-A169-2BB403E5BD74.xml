@@ -1,0 +1,125 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D78B8E03-3004-DBF3-A169-2BB403E5BD74" name="STREET">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>316028B2-463E-D93B-DCBB-A77958793410</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="street_id" id="A0F66F90-4C9B-3E09-AD8D-CB70080A210B">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique street ID within the authority — reused across authorities]]></commentInRDBMS>
+<generatorID>80C80A37-407B-D4B9-87A9-AE7921B84459</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="street_name" id="CDCEBCDE-C5DE-250F-E224-C42B677BBB64">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Name of the street ]]></commentInRDBMS>
+<generatorID>2E9703C5-3AF7-DCA3-6443-953AD6657579</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="street_length_meters" id="67936F8F-4137-BB87-4644-EE1E50E37104">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Length of the street in metres]]></commentInRDBMS>
+<generatorID>1E1612F9-E281-717A-6032-367D6E052423</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="street_road_surface" id="80C0F122-7AA7-9798-CEF7-D56A3E38BDA7">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Road surface type ]]></commentInRDBMS>
+<generatorID>727E605E-4385-D07F-147B-B7B79E902E6D</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<constraintName>road surface reasons</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="A" description="Asphalt"/>
+<valueDef value="C" description="Concrete"/>
+<valueDef value="U" description="Unsealed"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="street_num_lanes" id="93327A16-A5C7-8055-ACA9-FE1C2FB0E5C6">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Number of lanes on the street
+
+]]></commentInRDBMS>
+<generatorID>9303FCCA-A179-3686-CCD2-322AF5D0FAE5</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="auth_name" id="8D524B9A-B1AC-F03E-FA38-30604AD664BF">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[council who has authority's name]]></commentInRDBMS>
+<generatorID>55704B3F-3C9F-8D88-669A-3935A0FF8AAE</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B1DCB035-D3E8-016B-1320-BB072EB39C08" referredColumn="D9EECF92-3C2D-5CBC-C0E4-3B34D6E4AFBA"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4AD80CFB-C187-52AA-BB9B-CE8BCB04E28E" name="STREET_PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>14B26635-E007-2377-564D-C5829E571F4C</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A0F66F90-4C9B-3E09-AD8D-CB70080A210B"/>
+<colUsage columnID="8D524B9A-B1AC-F03E-FA38-30604AD664BF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DE06E761-33ED-47F8-1F56-1F4931075B48" name="STREET_LOCAL_AUTHORITY_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:52 UTC</createdTime>
+<generatorID>F91BA8D2-787E-2E25-E724-847D5C0D968A</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8D524B9A-B1AC-F03E-FA38-30604AD664BF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

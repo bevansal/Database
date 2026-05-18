@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F9687E5E-7EB5-C911-2F4A-268FB9753157" name="BIN_COLLECTION">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:24:34 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="bc_collected_kgs" id="2454B432-6C10-AB79-0E9E-FF07CBA142FD">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:24:43 UTC</createdTime>
+<commentInRDBMS><![CDATA[Weight of waste collected from this bin in kg ]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="bc_overweight" id="8B580389-8B30-0618-B9D4-2DCEC2E37DE7">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:25:06 UTC</createdTime>
+<commentInRDBMS><![CDATA[Whether the bin was overweight and not collected]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<constraintName>overweight reasons</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="N" description="No"/>
+<valueDef value="Y" description="Yes"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="bin_rfid_tag" id="4DE3A988-C8F9-FB4E-AB7B-4C509FABAF01">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:35:54 UTC</createdTime>
+<commentInRDBMS><![CDATA[24 hex characters uniquely identifying this bin]]></commentInRDBMS>
+<generatorID>4EAB95C2-6D1A-B194-312F-38BCDB3FC6EA</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<referedAttribute>D8F2B2D7-C2CC-ADDB-FCE4-8DDB03153991</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>24</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="run_id" id="81262D04-0B8D-9DFE-7C2E-EDE6A3640486">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:43:16 UTC</createdTime>
+<commentInRDBMS><![CDATA[System-generated surrogate key for a collection run]]></commentInRDBMS>
+<generatorID>2CCD32B2-462A-38B9-470A-E8899EF08B1C</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<referedAttribute>60005A58-66C7-2D2B-210D-A99A06424664</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B798BB2E-1825-C50A-AAEA-8B908E545DB6" name="BIN_COLLECTION PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:36:23 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>4DE3A988-C8F9-FB4E-AB7B-4C509FABAF01</attributeRef>
+<attributeRef>81262D04-0B8D-9DFE-7C2E-EDE6A3640486</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

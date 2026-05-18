@@ -1,0 +1,125 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="19B2E133-4D2F-C2B7-5A40-EDE2416323E2" name="LOCAL_AUTHORITY">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 02:28:01 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="auth_name" id="C3FB38C9-F242-779D-0C56-51CEA0E4FAED">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 02:35:40 UTC</createdTime>
+<commentInRDBMS><![CDATA[council who has authority's name]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="auth_ceo_given_name" id="83284C7E-0C53-3969-431C-C21AF288AA58">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 09:46:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Given name of the authority's CEO]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="auth_ceo_family_name" id="3070D695-1DF8-B3F9-C155-C2C6CBA5746D">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 09:50:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[Family name of the authority's CEO]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="auth_contact_phone" id="22504A9E-B93B-5619-8CDD-EDC31F79F91F">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 09:50:39 UTC</createdTime>
+<commentInRDBMS><![CDATA[Contact phone number of the authority]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="auth_total_area_sqkm" id="30A304B0-7F76-C7B0-2A0F-8A14CE5ABC89">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 09:51:15 UTC</createdTime>
+<commentInRDBMS><![CDATA[Total area of the authority in square kilometres]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="auth_type" id="F9BD0F08-44A4-BBC5-8DFE-2758F52C556B">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 09:51:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[Type of authority ]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<constraintName>List of auths</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="B" description="Borough"/>
+<valueDef value="C" description="City"/>
+<valueDef value="D" description="District Council"/>
+<valueDef value="S" description="Shire"/>
+<valueDef value="T" description="Town"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="1BA9B1FA-4359-5C11-8B1E-465C994A7528" name="LOCAL_AUTHORITY PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 02:35:51 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C3FB38C9-F242-779D-0C56-51CEA0E4FAED</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A1AA8498-1742-0A6B-71C7-14D40F3C237E" name="PROD_CATEGORY">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:33:23 UTC</createdTime>
+<generatorID>9B50E04C-ED62-239E-A775-C4A9CB3C417B</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="p_cat_id" id="13F77AD7-9D15-26D4-61E2-7E7DE535966D">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:33:23 UTC</createdTime>
+<generatorID>193DE38D-CB65-B591-94B6-2C104A7E3ACF</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="p_cat_name" id="3467738E-3D8F-27CC-1EA2-A96672D6C1F0">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:33:23 UTC</createdTime>
+<generatorID>8E58AD0E-5C13-3286-199C-60903B44D7E1</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="82454600-4211-434A-9AF8-1D040D715271" name="PROD_CATEGORY_PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:33:23 UTC</createdTime>
+<generatorID>27367B0D-D0CF-3DFC-64BD-4C6022E39D0D</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="13F77AD7-9D15-26D4-61E2-7E7DE535966D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

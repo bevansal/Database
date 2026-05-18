@@ -1,0 +1,104 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EE89B71A-7DE5-8745-0F9F-525930C28A67" name="TRUCK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:16:10 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="truck_vin" id="2E233DFA-8B6C-3F1A-C17A-88E8D30C5B0B">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:16:23 UTC</createdTime>
+<commentInRDBMS><![CDATA[Vehicle Identification Number ]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="truck_rego" id="ECDDA235-F451-4E21-CB4A-1553B5C803E7">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:19:16 UTC</createdTime>
+<commentInRDBMS><![CDATA[Custom registration number ]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="truck_make" id="646FAE2B-91DC-F650-DCEF-AA6D90516815">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:20:21 UTC</createdTime>
+<commentInRDBMS><![CDATA[Manufacturer of the truck ]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="truck_model" id="26DA46F1-A40D-5606-EDD8-714D795CBAE2">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:22:02 UTC</createdTime>
+<commentInRDBMS><![CDATA[Model name of the truck]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="truck_year" id="C9775EDB-75ED-E642-20CF-A2CB31316EAD">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:22:42 UTC</createdTime>
+<commentInRDBMS><![CDATA[Year of manufacture of the truck
+]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="5FEB2386-AED0-7B53-28A7-75E73874F04A" name="TRUCK PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:18:54 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2E233DFA-8B6C-3F1A-C17A-88E8D30C5B0B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

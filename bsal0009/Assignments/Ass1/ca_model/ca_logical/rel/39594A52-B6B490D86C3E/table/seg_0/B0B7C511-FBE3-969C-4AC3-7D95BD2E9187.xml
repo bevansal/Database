@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B0B7C511-FBE3-969C-4AC3-7D95BD2E9187" name="PROPERTY">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>CED9C685-1F8C-938F-FF5C-7B628150034D</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="prop_id" id="2D481C8A-D010-D447-BE4B-AF07FCFB03CA">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[System-generated surrogate key for property]]></commentInRDBMS>
+<generatorID>037EC39C-EF2C-DB4E-4FE8-BFFA773DFE8C</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="street_num" id="B5DC5C29-97F4-C3A6-099A-16BD308AEBE0">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Street number of the property within its street — reused per street
+]]></commentInRDBMS>
+<generatorID>240F5142-1A43-DADA-987F-5F56FD76D493</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="street_id" id="FC76C923-0FD8-EE29-1B72-132CEF0F955F">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique street ID within the authority — reused across authorities]]></commentInRDBMS>
+<generatorID>C7EAA8D6-B0D6-52BD-EB0F-333599C32C76</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D2CE2649-717C-8BB4-FA42-2E91C83B3F20" referredColumn="A0F66F90-4C9B-3E09-AD8D-CB70080A210B"/>
+</associations>
+</Column>
+<Column name="auth_name" id="3E428D2D-6916-B4D5-CF5F-CBF4EE8355F6">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[council who has authority's name]]></commentInRDBMS>
+<generatorID>6B5C49C8-2688-EAB5-FAC9-B69AC0AF51A2</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D2CE2649-717C-8BB4-FA42-2E91C83B3F20" referredColumn="8D524B9A-B1AC-F03E-FA38-30604AD664BF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BB372238-3210-FC61-0E39-E9AA9E9F4A0C" name="PROPERTY_PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>7840CA75-8DE1-8EFB-82B8-7981A1F95699</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2D481C8A-D010-D447-BE4B-AF07FCFB03CA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B948C966-7596-FC09-2E8D-8631A37FDF1D" name="PROPERTY_STREET_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:52 UTC</createdTime>
+<generatorID>279F1BAA-7C80-838C-9567-6EC945AC414A</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FC76C923-0FD8-EE29-1B72-132CEF0F955F"/>
+<colUsage columnID="3E428D2D-6916-B4D5-CF5F-CBF4EE8355F6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

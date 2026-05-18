@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="owner_prop-owner_fk" directorySegmentName="seg_0" id="318EB371-4310-198D-0311-240F89B79500">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:01:26 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<sourcePk>CF4504D7-86E1-F9E0-6E51-C9BC23A0703D</sourcePk>
+<identifying>true</identifying>
+<nameOnTarget> owns</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>31B15F3D-47A2-441D-1583-ED9578AFFDB2</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8ABFE4D8-2FEB-7A74-E722-531A21B07E1C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

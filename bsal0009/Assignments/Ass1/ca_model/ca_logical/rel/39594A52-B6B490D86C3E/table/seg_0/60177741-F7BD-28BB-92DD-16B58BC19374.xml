@@ -1,0 +1,124 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="60177741-F7BD-28BB-92DD-16B58BC19374" name="CONTRACT_BIN">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>F13AA284-A2ED-81A8-A5EE-D984C43A0711</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cb_id" id="4DC96DC2-D79C-1AE2-3C4E-04558C3773F1">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[System-generated surrogate key for a contract bin offering]]></commentInRDBMS>
+<generatorID>D058FAAF-9700-CA34-96A6-CE4B4D141977</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cb_contract_supply_cost" id="41D34437-526A-0C7A-40A6-63332A283D57">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Contract-specific supply cost for this bin type and size
+]]></commentInRDBMS>
+<generatorID>331A7DD2-048E-DD19-DF01-6F3AFAF4494F</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="bin_size" id="C5AADE1A-2AD8-61FD-CB84-1A631D45F8DE">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Capacity of the bin in litres ]]></commentInRDBMS>
+<generatorID>BA174794-FD1C-AA8C-F2B8-DBFB5E806683</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A20D8A3D-07A4-2885-6DE6-75F9F4CFA1DC" referredColumn="392D96AF-1F2C-240E-C5C3-0231273C696F"/>
+</associations>
+</Column>
+<Column name="waste_type_id" id="779440B5-8DA3-6576-8498-A576231063FE">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique identifier for a waste type ]]></commentInRDBMS>
+<generatorID>A4BD18DE-1DCA-8A23-860A-6E81BA84B9A8</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A20D8A3D-07A4-2885-6DE6-75F9F4CFA1DC" referredColumn="3915E909-0EFE-A81B-32CA-522DBBD01EE2"/>
+</associations>
+</Column>
+<Column name="contract_no" id="4F71C760-19FA-2B4D-1894-1946BC5FC191">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique contract number assigned to each contract]]></commentInRDBMS>
+<generatorID>8F1411C3-4C69-0633-C7B9-A7EE19500FB3</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1ECC9EDF-D468-8AD0-BC29-FB18A010E092" referredColumn="EC9B31D3-0288-A9D8-31A0-BC8D5A13DE11"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="690CE7DE-5760-C02D-BA22-58CD20EF723A" name="CONTRACT_BIN_PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:51 UTC</createdTime>
+<generatorID>590E06B9-C805-C665-59B3-A81A70899FC4</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4DC96DC2-D79C-1AE2-3C4E-04558C3773F1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="33085C45-DF33-1125-4BE8-409E30068D02" name="CONTRACT_BIN_BIN_TYPE_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:52 UTC</createdTime>
+<generatorID>D6FA64D6-CF90-5C4F-401F-60FA060F0709</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C5AADE1A-2AD8-61FD-CB84-1A631D45F8DE"/>
+<colUsage columnID="779440B5-8DA3-6576-8498-A576231063FE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AB5465E4-5ED2-EBD4-5967-D24D2A569183" name="CONTRACT_BIN_CONTRACT_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:52 UTC</createdTime>
+<generatorID>E27C4F9E-35CE-7D3F-1B50-4182412473DF</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4F71C760-19FA-2B4D-1894-1946BC5FC191"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

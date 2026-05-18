@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="contract_contwaste" directorySegmentName="seg_0" id="05133F17-9B58-AB9B-79CD-651330FCA661">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:05:22 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<sourcePk>ED295836-AE0F-D02A-49AB-39643408FDBF</sourcePk>
+<identifying>true</identifying>
+<nameOnTarget>covers</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>BC9C5294-79E7-022C-A35F-631F6412A40B</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>15BCBB44-11C2-BE70-F401-4829C0AD9359</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

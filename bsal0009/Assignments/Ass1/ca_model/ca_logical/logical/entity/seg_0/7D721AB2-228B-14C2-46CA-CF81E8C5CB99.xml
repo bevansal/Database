@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7D721AB2-228B-14C2-46CA-CF81E8C5CB99" name="BIN">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:10:58 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="bin_rfid_tag" id="D8F2B2D7-C2CC-ADDB-FCE4-8DDB03153991">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:14:52 UTC</createdTime>
+<commentInRDBMS><![CDATA[24 hex characters uniquely identifying this bin]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>24</dataTypeSize>
+<ownDataTypeParameters>24,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="bin_supply_date" id="9D371E24-9095-BA33-C7F3-4F5A5060931C">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:11:25 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date this bin was supplied to the property]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="bin_replacement_reason" id="59F25D77-3CC3-AF47-C3A6-B467EFCFF816">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:15:32 UTC</createdTime>
+<commentInRDBMS><![CDATA[Reason for replacement if this bin replaces a previous bin]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<constraintName>br_reasons</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>2</dataTypeSize>
+<listOfValues>
+<valueDef value="BF" description="Bin Failure"/>
+<valueDef value="DO" description="Damaged by owner"/>
+<valueDef value="DW" description="Damaged during pick up of waste"/>
+<valueDef value="S" description="Stolen"/>
+</listOfValues>
+<ownDataTypeParameters>2,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prop_id" id="6A773DA9-218F-5D0F-E99C-0B83CA11C58B">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:25:43 UTC</createdTime>
+<commentInRDBMS><![CDATA[System-generated surrogate key for property]]></commentInRDBMS>
+<generatorID>02DD76B4-DA4A-96C6-2331-85EB44AFDA9B</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<referedAttribute>037EC39C-EF2C-DB4E-4FE8-BFFA773DFE8C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cb_id" id="06ECF33E-1798-092F-0C5C-E7207BDAE77A">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:29:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[System-generated surrogate key for a contract bin offering]]></commentInRDBMS>
+<generatorID>D6BCDE33-8FC4-96BA-5A95-4D6C0A51AF09</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<referedAttribute>D058FAAF-9700-CA34-96A6-CE4B4D141977</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FFF9A548-3F9B-BEDE-6219-74854F75BD48" name="BIN PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:15:24 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D8F2B2D7-C2CC-ADDB-FCE4-8DDB03153991</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

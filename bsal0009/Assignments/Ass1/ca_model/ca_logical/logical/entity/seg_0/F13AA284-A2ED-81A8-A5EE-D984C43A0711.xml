@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F13AA284-A2ED-81A8-A5EE-D984C43A0711" name="CONTRACT_BIN">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:08:50 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cb_id" id="D058FAAF-9700-CA34-96A6-CE4B4D141977">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:09:21 UTC</createdTime>
+<commentInRDBMS><![CDATA[System-generated surrogate key for a contract bin offering]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cb_contract_supply_cost" id="331A7DD2-048E-DD19-DF01-6F3AFAF4494F">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:09:58 UTC</createdTime>
+<commentInRDBMS><![CDATA[Contract-specific supply cost for this bin type and size
+]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="bin_size" id="BA174794-FD1C-AA8C-F2B8-DBFB5E806683">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:12:22 UTC</createdTime>
+<commentInRDBMS><![CDATA[Capacity of the bin in litres ]]></commentInRDBMS>
+<generatorID>D6FA64D6-CF90-5C4F-401F-60FA060F0709</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<referedAttribute>977A35DB-94E4-4D88-BE65-F38747085327</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="waste_type_id" id="A4BD18DE-1DCA-8A23-860A-6E81BA84B9A8">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:12:22 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique identifier for a waste type ]]></commentInRDBMS>
+<generatorID>D6FA64D6-CF90-5C4F-401F-60FA060F0709</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<referedAttribute>A4619F8F-ED46-F8BF-5BC4-DDCEBC82D40A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="contract_no" id="8F1411C3-4C69-0633-C7B9-A7EE19500FB3">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:16:47 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique contract number assigned to each contract]]></commentInRDBMS>
+<generatorID>E27C4F9E-35CE-7D3F-1B50-4182412473DF</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<referedAttribute>19540CDE-1A6F-36CC-5C67-6128E1BC6F00</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="590E06B9-C805-C665-59B3-A81A70899FC4" name="CONTRACT_BIN PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:10:08 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D058FAAF-9700-CA34-96A6-CE4B4D141977</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

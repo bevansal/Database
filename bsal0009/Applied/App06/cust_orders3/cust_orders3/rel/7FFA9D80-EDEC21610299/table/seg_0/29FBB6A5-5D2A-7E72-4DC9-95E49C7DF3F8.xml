@@ -1,0 +1,90 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="29FBB6A5-5D2A-7E72-4DC9-95E49C7DF3F8" name="PRODUCT">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:33:23 UTC</createdTime>
+<generatorID>432BFFD1-4122-F24C-12A7-F953FBEF4F43</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="prod_no" id="5FBC4670-C63A-12BE-4D3C-2C9D8C0CB01F">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:33:23 UTC</createdTime>
+<commentInRDBMS><![CDATA[Product number]]></commentInRDBMS>
+<generatorID>FBB95A57-79F7-3070-1E65-C1AB345E0E68</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prod_desc" id="751BADDD-70BE-0A8E-CDA3-DBD3E8A23CF0">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:33:23 UTC</createdTime>
+<generatorID>1FDF2D7A-3BD4-8FE0-15E8-A6A112EA682C</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prod_unitprice" id="D27C745E-E728-043E-D075-62D43D6E21C7">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:33:23 UTC</createdTime>
+<generatorID>A57ABA2E-CC2B-CE8E-1B1B-8DEBBAEC0180</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,7,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="p_cat_id" id="E8AB0EAD-6076-1DCA-C290-6E56946CE611">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:33:23 UTC</createdTime>
+<generatorID>16BAD3D2-92D0-CCD7-3F22-009E5E496E41</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="85E4765D-C07E-5C5E-E71E-7AB205B8D226" referredColumn="13F77AD7-9D15-26D4-61E2-7E7DE535966D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="83F6D134-1698-0214-8490-30A9FACA85E0" name="PRODUCT_PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:33:23 UTC</createdTime>
+<generatorID>95B7E9AA-E660-2F6F-A415-05DDE5D19160</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5FBC4670-C63A-12BE-4D3C-2C9D8C0CB01F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="072BAAC1-3ACF-5B07-E2BC-BCC5AEF1CF2B" name="prod_to_prodcategory">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:33:23 UTC</createdTime>
+<generatorID>800847C0-27F2-C719-9880-7A73628014EC</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E8AB0EAD-6076-1DCA-C290-6E56946CE611"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

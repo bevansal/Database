@@ -1,0 +1,176 @@
+SQL> 
+SQL> /*
+SQL>Databases Applied 7
+SQL>applied7_schema.sql
+SQL>
+SQL>student id: 34960686
+SQL>student name: Bevan Saldanha
+SQL>last modified date: 26/04/2026
+SQL>
+SQL>*/
+SQL> 
+SQL> -- DDL for SALES model (using ALTER TABLE)
+SQL> --
+SQL> 
+SQL> --
+SQL> -- Place DROP commands at head of schema file
+SQL> --
+SQL> DROP TABLE salesrep CASCADE CONSTRAINTS PURGE;
+
+Table SALESREP dropped.
+
+SQL> 
+SQL> DROP TABLE drug CASCADE CONSTRAINTS PURGE;
+
+Table DRUG dropped.
+
+SQL> 
+SQL> DROP TABLE salesrep_drug CASCADE CONSTRAINTS PURGE;
+
+Table SALESREP_DRUG dropped.
+
+SQL> 
+SQL> -- Create Tables
+SQL> -- Here using both table and column constraints
+SQL> --
+SQL> 
+SQL> CREATE TABLE salesrep (
+  2      slsrep_id     NUMBER(3) NOT NULL,
+  3      slsrep_name  VARCHAR2(50) NOT NULL,
+  4      slsrep_mobile CHAR(10) NOT NULL
+  5  );
+
+Table SALESREP created.
+
+SQL> 
+SQL> COMMENT ON COLUMN salesrep.slsrep_id IS
+  2      'Sales reps id';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN salesrep.slsrep_name IS
+  2      'Sales reps name';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN salesrep.slsrep_mobile IS
+  2      'Sales reps mobile number';
+
+Comment created.
+
+SQL> 
+SQL> 
+SQL> /* SALESREP constraints here */
+SQL> ALTER TABLE salesrep
+  2  ADD CONSTRAINT salesrep_pk 
+  3  PRIMARY KEY (slsrep_id);
+
+Table SALESREP altered.
+
+SQL> 
+SQL> ALTER TABLE salesrep 
+  2  ADD CONSTRAINT uq_slsrep_mobile 
+  3  UNIQUE (slsrep_mobile);
+
+Table SALESREP altered.
+
+SQL> 
+SQL> /* DRUG table */
+SQL> CREATE TABLE drug (
+  2      drug_code   CHAR(6) NOT NULL,
+  3      drug_name   VARCHAR2(50),
+  4      drug_pbs   CHAR(1) NOT NULL
+  5  );
+
+Table DRUG created.
+
+SQL> 
+SQL> COMMENT ON COLUMN drug.drug_code IS
+  2      'Drug code';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN drug.drug_name IS
+  2      'Drug name';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN drug.drug_pbs IS
+  2      'Drug is either PBS or non-PBS';
+
+Comment created.
+
+SQL> 
+SQL> /* DRUG constraints here */
+SQL> ALTER TABLE drug
+  2  ADD CONSTRAINT drug_pk 
+  3  PRIMARY KEY (drug_code);
+
+Table DRUG altered.
+
+SQL> 
+SQL> ALTER TABLE drug
+  2  ADD CONSTRAINT chk_drug_pbs
+  3  CHECK (drug_pbs IN ('Y', 'N'));
+
+Table DRUG altered.
+
+SQL> 
+SQL> /* SALESREP_DRUG table */
+SQL> CREATE TABLE salesrep_drug (
+  2      drug_code     CHAR(6) NOT NULL,
+  3      slsrep_id     NUMBER(3) NOT NULL,
+  4      sd_date_assigned DATE NOT NULL
+  5  );
+
+Table SALESREP_DRUG created.
+
+SQL> 
+SQL> COMMENT ON COLUMN salesrep_drug.drug_code IS
+  2      'Sales rep drug code';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN salesrep_drug.slsrep_id IS
+  2      'Sales rep id';
+
+Comment created.
+
+SQL> 
+SQL> COMMENT ON COLUMN salesrep_drug.sd_date_assigned IS
+  2      'sales rep drug date assigned';
+
+Comment created.
+
+SQL> 
+SQL> 
+SQL> /* SALESREP constraints here */
+SQL> ALTER TABLE salesrep_drug
+  2  ADD CONSTRAINT salesrep_drug_pk
+  3  PRIMARY KEY (drug_code, slsrep_id);
+
+Table SALESREP_DRUG altered.
+
+SQL> 
+SQL> ALTER TABLE salesrep_drug
+  2  ADD CONSTRAINT salesrep_drug_fk1
+  3  FOREIGN KEY (drug_code)
+  4  REFERENCES drug (drug_code);
+
+Table SALESREP_DRUG altered.
+
+SQL> 
+SQL> ALTER TABLE salesrep_drug
+  2  ADD CONSTRAINT salesrep_drug_fk2
+  3  FOREIGN KEY (slsrep_id)
+  4  REFERENCES salesrep (slsrep_id);
+
+Table SALESREP_DRUG altered.
+
+SQL> 
+SQL> SPOOL OFF

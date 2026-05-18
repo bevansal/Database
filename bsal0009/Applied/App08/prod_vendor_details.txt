@@ -1,0 +1,88 @@
+SQL> 
+SQL> -- describe tables
+SQL> desc product;
+Name       Null?    Type         
+---------- -------- ------------ 
+PROD_NO    NOT NULL NUMBER(4)    
+PROD_NAME  NOT NULL VARCHAR2(50) 
+PROD_PRICE NOT NULL NUMBER(6,2)  
+PROD_STOCK NOT NULL NUMBER(3)    
+VENDOR_ID  NOT NULL NUMBER(3)    
+SQL> desc vendor;
+Name         Null?    Type         
+------------ -------- ------------ 
+VENDOR_ID    NOT NULL NUMBER(3)    
+VENDOR_NAME  NOT NULL VARCHAR2(50) 
+VENDOR_PHONE NOT NULL CHAR(10)     
+SQL> 
+SQL> -- show data inserted
+SQL> select * from vendor order by vendor_id;
+
+ VENDOR_ID VENDOR_NAME                                        VENDOR_PHO
+---------- -------------------------------------------------- ----------
+         1 TechSource                                         0412345678
+         2 Global Storage                                     0423456789
+         3 NextGen Electronics                                0434567890
+         4 NoStock Supplies                                   0445678901
+         5 Future Devices                                     0456789012
+
+SQL> select * from product order by prod_no;
+
+   PROD_NO PROD_NAME                                          PROD_PRICE PROD_STOCK  VENDOR_ID
+---------- -------------------------------------------------- ---------- ---------- ----------
+       101 1TB SSD                                                   120         15          1
+       102 512GB SSD                                                  80          8          1
+       103 External HDD 2TB                                           95         20          1
+       104 4TB NAS Drive                                             200          5          2
+       105 USB Flash Drive 128GB                                      25         30          2
+       106 Wireless Mouse                                             40         12          3
+       107 Mechanical Keyboard                                       150          9          3
+       108 Gaming Headset                                             85         18          3
+       109 Webcam HD                                                  70         22          3
+       110 Laptop Cooling Pad                                         35         14          3
+
+10 rows selected. 
+
+SQL> 
+SQL> SELECT '1. VENDOR Rows (5 required): ' AS "Table Loaded",
+  2         COUNT(*)
+  3    FROM vendor
+  4  UNION
+  5  SELECT '2. PRODUCT Rows (10 required): ',
+  6         COUNT(*)
+  7    FROM product;
+
+Table Loaded                      COUNT(*)
+------------------------------- ----------
+1. VENDOR Rows (5 required):             5
+2. PRODUCT Rows (10 required):          10
+
+SQL> 
+SQL> -- Vendors without products
+SQL> select 'Vendor without products' as vendor_details, vendor_id
+  2  from vendor where vendor_id not in (select vendor_id from product)
+  3  order by vendor_id;
+
+VENDOR_DETAILS           VENDOR_ID
+----------------------- ----------
+Vendor without products          4
+Vendor without products          5
+
+SQL> 
+SQL> -- products with stock < 10
+SQL> SELECT PROD_NO,
+  2      PROD_NAME,
+  3      PROD_PRICE,
+  4      prod_stock
+  5   FROM PRODUCT
+  6   where prod_stock < 10
+  7      order by prod_stock;
+
+   PROD_NO PROD_NAME                                          PROD_PRICE PROD_STOCK
+---------- -------------------------------------------------- ---------- ----------
+       104 4TB NAS Drive                                             200          5
+       102 512GB SSD                                                  80          8
+       107 Mechanical Keyboard                                       150          9
+
+SQL> 
+SQL> set echo OFF

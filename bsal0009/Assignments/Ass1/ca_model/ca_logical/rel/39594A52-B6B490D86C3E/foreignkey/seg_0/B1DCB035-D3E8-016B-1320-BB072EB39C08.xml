@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B1DCB035-D3E8-016B-1320-BB072EB39C08" containerWithKeyObject="D78B8E03-3004-DBF3-A169-2BB403E5BD74" localFKIndex="DE06E761-33ED-47F8-1F56-1F4931075B48" name="STREET_LOCAL_AUTHORITY_FK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:52:52 UTC</createdTime>
+<generatorID>F91BA8D2-787E-2E25-E724-847D5C0D968A</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<referredTableLongName>LOCAL_AUTHORITY</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>98B416BB-5EF5-596F-B609-343CFF53679C</referredTableID>
+<keyObject>315FBBDD-546A-7A01-6289-EEBE3B9923FA</keyObject>
+<referredKeyID>315FBBDD-546A-7A01-6289-EEBE3B9923FA</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>auth_name</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

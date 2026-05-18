@@ -1,0 +1,44 @@
+SQL> 
+SQL> SELECT
+  2      d.drone_id,
+  3      dt.dt_model,
+  4      TO_CHAR(d.drone_pur_date, 'FMDD Month YYYY') AS purchasedate,
+  5      COUNT(ds.drone_id) AS timeserviced
+  6  FROM
+  7      drone.drone d
+  8      JOIN drone.drone_type dt
+  9          ON d.dt_code = dt.dt_code
+ 10      JOIN drone.drone_service ds
+ 11          ON d.drone_id = ds.drone_id
+ 12  WHERE
+ 13      dt.dt_model <> 'DJI Inspire 2'
+ 14  GROUP BY
+ 15      d.drone_id,
+ 16      dt.dt_model,
+ 17      d.drone_pur_date
+ 18  HAVING
+ 19      COUNT(ds.drone_id) >
+ 20      (
+ 21          SELECT
+ 22              AVG(service_count)
+ 23          FROM
+ 24              (
+ 25                  SELECT
+ 26                      COUNT(*) AS service_count
+ 27                  FROM
+ 28                      drone.drone_service
+ 29                  GROUP BY
+ 30                      drone_id
+ 31              )
+ 32      )
+ 33  ORDER BY
+ 34      dt.dt_model,
+ 35      d.drone_id;
+
+  DRONE_ID DT_MODEL                                           PURCHASEDATE                                 TIMESERVICED
+---------- -------------------------------------------------- -------------------------------------------- ------------
+       101 DJI Mavic Air 2 Flymore Combo                      13 January 2021                                         3
+       118 SwellPro Spry                                      1 April 2021                                            4
+
+SQL> 
+SQL> SPOOL OFF

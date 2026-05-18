@@ -1,0 +1,109 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9760BF4D-9EED-2771-A0AC-EFEB424B0DAD" name="COLLECTION_RUN">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:23:37 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="run_id" id="60005A58-66C7-2D2B-210D-A99A06424664">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:23:54 UTC</createdTime>
+<commentInRDBMS><![CDATA[System-generated surrogate key for a collection run]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cr_date" id="C7FC0623-6DBB-3A5B-F5EB-F1A30BC9643E">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 10:24:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date of this collection run]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="truck_vin" id="7897D22A-28E8-05DD-FDF0-631A325C0212">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:30:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[Vehicle Identification Number ]]></commentInRDBMS>
+<generatorID>5136F154-D82C-92FF-F339-2CB134F0C2B1</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<referedAttribute>2E233DFA-8B6C-3F1A-C17A-88E8D30C5B0B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="contract_no" id="50F53B4A-C6E5-CB44-BAEB-5507E766ED86">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:32:29 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique contract number assigned to each contract]]></commentInRDBMS>
+<generatorID>F29F16E8-FEEA-D1AF-4F50-62A1EC4ACE7B</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<referedAttribute>57BB79DF-F4F7-A139-0442-C1B6BA0797A7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="waste_type_id" id="96B9070A-EC32-F9E5-ABF6-04043ADEA869">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:43:38 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique identifier for a waste type ]]></commentInRDBMS>
+<generatorID>F29F16E8-FEEA-D1AF-4F50-62A1EC4ACE7B</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<referedAttribute>41A19BD3-18FA-0694-9D96-0477220277A0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7D3EECCD-FF25-2645-1528-4EDA7004BD46" name="COLLECTION_RUN PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 12:43:11 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>60005A58-66C7-2D2B-210D-A99A06424664</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

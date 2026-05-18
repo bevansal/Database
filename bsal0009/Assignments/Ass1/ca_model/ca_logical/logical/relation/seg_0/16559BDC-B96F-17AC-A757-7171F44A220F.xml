@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="auth_contract_fk" directorySegmentName="seg_0" id="16559BDC-B96F-17AC-A757-7171F44A220F">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 11:50:55 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<sourcePk>1BA9B1FA-4359-5C11-8B1E-465C994A7528</sourcePk>
+<identifying>false</identifying>
+<nameOnSource> </nameOnSource>
+<nameOnTarget>signs</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>19B2E133-4D2F-C2B7-5A40-EDE2416323E2</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>BC9C5294-79E7-022C-A35F-631F6412A40B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

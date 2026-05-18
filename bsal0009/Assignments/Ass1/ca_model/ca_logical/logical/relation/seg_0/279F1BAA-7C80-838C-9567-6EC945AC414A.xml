@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="street_prop_fk" directorySegmentName="seg_0" id="279F1BAA-7C80-838C-9567-6EC945AC414A">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-05-01 11:51:48 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="39594A52-C2E0-EDF9-54D8-B6B490D86C3E" value="true"/>
+</engineerTo>
+<sourcePk>14B26635-E007-2377-564D-C5829E571F4C</sourcePk>
+<identifying>false</identifying>
+<nameOnTarget>contains</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>316028B2-463E-D93B-DCBB-A77958793410</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>CED9C685-1F8C-938F-FF5C-7B628150034D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,93 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F326D618-E20A-4B93-6CBE-9299FA674681" name="ORDERLINE">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:15:01 UTC</createdTime>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<engineerTo>
+<item key="7FFA9D80-E607-D2CA-F5D4-EDEC21610299" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="order_no" id="C23A0A4D-65CE-D0C5-C311-82AAD0148FA4">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:15:45 UTC</createdTime>
+<commentInRDBMS><![CDATA[Order number]]></commentInRDBMS>
+<generatorID>0DBA09E1-BB1F-E811-8CF5-0EF6FBC045D5</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<engineerTo>
+<item key="7FFA9D80-E607-D2CA-F5D4-EDEC21610299" value="true"/>
+</engineerTo>
+<referedAttribute>3D176333-980A-D558-0B47-7EC4A8101CA9</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prod_no" id="4559D791-699E-E2A4-3002-C3CDD8EB81CE">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:17:54 UTC</createdTime>
+<commentInRDBMS><![CDATA[Product number]]></commentInRDBMS>
+<generatorID>37E1C2FD-E272-5809-B4CD-D3B5B190FA33</generatorID>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<engineerTo>
+<item key="7FFA9D80-E607-D2CA-F5D4-EDEC21610299" value="true"/>
+</engineerTo>
+<referedAttribute>FBB95A57-79F7-3070-1E65-C1AB345E0E68</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ol_qtyordered" id="6A00673B-2ACE-C4DA-F415-8726E2DCCD76">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:18:28 UTC</createdTime>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<engineerTo>
+<item key="7FFA9D80-E607-D2CA-F5D4-EDEC21610299" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ol_lineprice" id="BCC13AF1-73B6-F4CF-ADA8-9E6F2D7E84E7">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:19:00 UTC</createdTime>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<engineerTo>
+<item key="7FFA9D80-E607-D2CA-F5D4-EDEC21610299" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="0134EBB0-F5EF-6D9E-6783-062DAE2CF4F8" name="ORDERLINE PK">
+<createdBy>bevansaldanha</createdBy>
+<createdTime>2026-04-14 07:16:50 UTC</createdTime>
+<ownerDesignName>cust_orders3</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="7FFA9D80-E607-D2CA-F5D4-EDEC21610299" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C23A0A4D-65CE-D0C5-C311-82AAD0148FA4</attributeRef>
+<attributeRef>4559D791-699E-E2A4-3002-C3CDD8EB81CE</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
